@@ -1,13 +1,3 @@
----
-title: ResearchMate API
-emoji: 📄
-colorFrom: red
-colorTo: pink
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 # ResearchMate — RAG API for Academic Papers
 
 A lightweight Retrieval-Augmented Generation (RAG) API that lets you upload research
