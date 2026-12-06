@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+langchain-text-splitters
+fastembed
+chromadb
+google-genai
+python-dotenv
+pydantic
