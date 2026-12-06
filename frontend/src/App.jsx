@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import logo from "./assets/researchmate_logo.png";
 import "./App.css";
 
-const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:8000";
+const API_BASE = (import.meta.env.VITE_API_BASE || "http://localhost:8000").replace(/\/$/, "");
 const DOC_NAMES_KEY = "researchmate_doc_names";
 
 async function apiRequest(path, options = {}, fallbackError = "Request failed.") {
